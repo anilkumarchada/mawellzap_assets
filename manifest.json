@@ -7,12 +7,12 @@
   "theme_color": "#16843b",
   "icons": [
     {
-      "src": "/mawellzap_assets/icons/mawellzap-icon-192.png",
+      "src": "/mawellzap_assets/icons/mawell-zap-icon-192x192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "/mawellzap_assets/icons/mawellzap-icon-512.png",
+      "src": "/mawellzap_assets/icons/mawell-zap-icon-512x512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
